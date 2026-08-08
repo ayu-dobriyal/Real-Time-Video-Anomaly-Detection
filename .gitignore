@@ -1,0 +1,6 @@
+﻿*.pth
+*.pt
+*.mp4
+*.avi
+*.db
+__pycache__/
